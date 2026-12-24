@@ -464,10 +464,11 @@
         </button>
       </div>
       <div class="modal-citation">
-        <h4>Public Domain Status: <span class="pd-verified">Verified (${movie.confidence_score}% Confidence)</span></h4>
+        <h4>Public Domain Research: <span class="pd-verified">${movie.edition_copy_review_required ? 'Source matched · copy review needed' : 'Verified (' + movie.confidence_score + '% Confidence)'}</span></h4>
         <ul class="pd-evidence">
           ${pdEvidence}
         </ul>
+        ${movie.edition_copy_review_required ? '<p class="pd-source"><strong>Edition review:</strong> This Archive item matched the film title and year and contains playable video. Check the exact scan for separately copyrighted music, restoration work, subtitles, colorization, or other additions before commercial reuse.</p>' : ''}
         <p class="pd-source">
           Source: <a href="${movie.source_page}" target="_blank" rel="noopener">Internet Archive</a>
         </p>
