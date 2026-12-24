@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "updated": "2026-03-10T01:39:07.726799+00:00",
-  "total_movies": 15,
+  "updated": "2026-12-24T17:41:04.128Z",
+  "total_movies": 67,
   "source_info": {
     "primary": "Internet Archive (archive.org)",
     "verification": "Automated confidence scoring — minimum 90% required for inclusion",
@@ -19,9 +19,14 @@
     "kids"
   ],
   "category_counts": {
-    "drama": 13,
-    "documentary": 1,
-    "scifi": 1
+    "drama": 14,
+    "documentary": 2,
+    "scifi": 2,
+    "horror": 19,
+    "comedy": 3,
+    "kids": 21,
+    "action": 1,
+    "romance": 5
   },
   "movies": [
     {
@@ -293,7 +298,8 @@
       ],
       "source_page": "https://archive.org/details/cyrano-de-bergerac-1900-directed-by-clement-maurice",
       "verified_at": "2026-03-09"
-    },{
+    },
+    {
       "title": "The Phantom of the Opera (1925)",
       "year": 1925,
       "creator": "Rupert Julian",
@@ -436,7 +442,8 @@
       ],
       "source_page": "https://archive.org/details/NanookOfTheNorth1922",
       "verified_at": "2026-03-09"
-    } ,  {
+    },
+    {
       "title": "The Cabinet of Dr. Caligari",
       "year": 1920,
       "creator": "Robert Wiene",
@@ -521,7 +528,8 @@
       ],
       "source_page": "https://archive.org/details/OswaldTheLuckyRabbitInTrolleyTroubles_201712",
       "verified_at": "2026-03-09"
-    },  {
+    },
+    {
       "title": "Oswald the Lucky Rabbit – All Wet",
       "year": 1927,
       "creator": "Walt Disney & Ub Iwerks",
@@ -587,7 +595,8 @@
       ],
       "source_page": "https://archive.org/details/BillSpragueCollectionFelixAndTheBeautifulFatma-9.5mmPUBLICDOMAIN",
       "verified_at": "2026-03-09"
-    } , {
+    },
+    {
       "title": "Felix In Hollywood",
       "year": 1923,
       "creator": "Otto Messmer & Pat Sullivan",
@@ -722,7 +731,8 @@
       ],
       "source_page": "https://archive.org/details/Felix_FindsOut_NoAudio",
       "verified_at": "2026-03-09"
-    } , {
+    },
+    {
       "title": "Felix Goes West",
       "year": 1924,
       "creator": "Pat Sullivan",
@@ -757,7 +767,8 @@
       ],
       "source_page": "https://archive.org/details/Felix_GetstheCan_NoAudio",
       "verified_at": "2026-03-09"
-    }, {
+    },
+    {
       "title": "Oh Teacher (Oswald the Lucky Rabbit)",
       "year": 1927,
       "creator": "Walt Disney & Ub Iwerks",
@@ -790,7 +801,8 @@
       ],
       "source_page": "https://archive.org/details/oswald-the-lucky-rabbit-neck-n-neck-1928",
       "verified_at": "2026-03-09"
-    } , {
+    },
+    {
       "title": "The Skeleton Dance",
       "year": 1929,
       "creator": "Walt Disney / Silly Symphonies",
@@ -840,7 +852,8 @@
       ],
       "source_page": "https://archive.org/details/the-gallopin-gaucho-1928",
       "verified_at": "2026-03-09"
-    } , {
+    },
+    {
       "title": "Night of the Living Dead",
       "year": 1968,
       "creator": "George A. Romero",
@@ -886,144 +899,6 @@
         "public_domain_mark"
       ],
       "source_page": "https://archive.org/details/the.-amazing.-mr..-x.-1948",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "Orphans of the Storm",
-      "year": 1921,
-      "creator": "D.W. Griffith",
-      "identifier": "OrphansoftheStorm",
-      "category": "drama",
-      "poster": "https://archive.org/services/img/OrphansoftheStorm",
-      "embed_url": "https://archive.org/embed/OrphansoftheStorm",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "explicit_public_domain_license",
-        "trusted_collection"
-      ],
-      "source_page": "https://archive.org/details/OrphansoftheStorm",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "Post no Bills",
-      "year": 1896,
-      "creator": "Georges Méliès",
-      "identifier": "Post_no_Bills",
-      "category": "drama",
-      "poster": "https://archive.org/services/img/Post_no_Bills",
-      "embed_url": "https://archive.org/embed/Post_no_Bills",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "explicit_public_domain_license",
-        "trusted_collection"
-      ],
-      "source_page": "https://archive.org/details/Post_no_Bills",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "The County Fair",
-      "year": 1920,
-      "creator": "Maurice Tourneur",
-      "identifier": "CountyFair_",
-      "category": "drama",
-      "poster": "https://archive.org/services/img/CountyFair_",
-      "embed_url": "https://archive.org/embed/CountyFair_",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "explicit_public_domain_license",
-        "trusted_collection"
-      ],
-      "source_page": "https://archive.org/details/CountyFair_",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "Every Man His Own Cigar Lighter",
-      "year": 1903,
-      "creator": "Georges Méliès",
-      "identifier": "Every.Man.His.Own.Cigar.Lighter",
-      "category": "drama",
-      "poster": "https://archive.org/services/img/Every.Man.His.Own.Cigar.Lighter",
-      "embed_url": "https://archive.org/embed/Every.Man.His.Own.Cigar.Lighter",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "explicit_public_domain_license",
-        "trusted_collection"
-      ],
-      "source_page": "https://archive.org/details/Every.Man.His.Own.Cigar.Lighter",
-      "verified_at": "2026-03-09"
-    } ,  {
-      "title": "The Cabinet of Dr. Caligari",
-      "year": 1920,
-      "creator": "Robert Wiene",
-      "identifier": "TheCabinetOfDr.Caligari1920SilentMovieHorror",
-      "category": "horror",
-      "poster": "https://archive.org/services/img/TheCabinetOfDr.Caligari1920SilentMovieHorror",
-      "embed_url": "https://archive.org/embed/TheCabinetOfDr.Caligari1920SilentMovieHorror",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "trusted_collection"
-      ],
-      "source_page": "https://archive.org/details/TheCabinetOfDr.Caligari1920SilentMovieHorror",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "Nosferatu: A Symphony of Horror",
-      "year": 1922,
-      "creator": "F.W. Murnau",
-      "identifier": "nosferatu-1922_202504",
-      "category": "horror",
-      "poster": "https://archive.org/services/img/nosferatu-1922_202504",
-      "embed_url": "https://archive.org/embed/nosferatu-1922_202504",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "explicit_public_domain_license"
-      ],
-      "source_page": "https://archive.org/details/nosferatu-1922_202504",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "The Phantom of the Opera",
-      "year": 1925,
-      "creator": "Rupert Julian",
-      "identifier": "ThePhantomOfTheOpera1925",
-      "category": "horror",
-      "poster": "https://archive.org/services/img/ThePhantomOfTheOpera1925",
-      "embed_url": "https://archive.org/embed/ThePhantomOfTheOpera1925",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928",
-        "copyright_not_renewed"
-      ],
-      "source_page": "https://archive.org/details/ThePhantomOfTheOpera1925",
-      "verified_at": "2026-03-09"
-    },
-    {
-      "title": "Dr. Jekyll and Mr. Hyde",
-      "year": 1920,
-      "creator": "John S. Robertson",
-      "identifier": "Dr_Jekyll_and_Mr_Hyde_1920",
-      "category": "horror",
-      "poster": "https://archive.org/services/img/Dr_Jekyll_and_Mr_Hyde_1920",
-      "embed_url": "https://archive.org/embed/Dr_Jekyll_and_Mr_Hyde_1920",
-      "source": "Internet Archive",
-      "confidence_score": 100,
-      "public_domain_evidence": [
-        "release_year_pre_1928"
-      ],
-      "source_page": "https://archive.org/details/Dr_Jekyll_and_Mr_Hyde_1920",
       "verified_at": "2026-03-09"
     },
     {
@@ -1093,7 +968,8 @@
       ],
       "source_page": "https://archive.org/details/TheCatAndTheCanary1927",
       "verified_at": "2026-03-09"
-    } , {
+    },
+    {
       "title": "Dr. Jekyll and Mr. Hyde",
       "year": 1912,
       "creator": "Lucius Henderson",
@@ -1103,7 +979,10 @@
       "embed_url": "https://archive.org/embed/Dr.JekyllAndMr.Hyde1912_201312",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "silent_film_public_domain"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "silent_film_public_domain"
+      ],
       "source_page": "https://archive.org/details/Dr.JekyllAndMr.Hyde1912_201312",
       "verified_at": "2026-03-09"
     },
@@ -1117,7 +996,10 @@
       "embed_url": "https://archive.org/embed/DrJekyllAndMrHyde1913",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "public_domain_mark"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "public_domain_mark"
+      ],
       "source_page": "https://archive.org/details/DrJekyllAndMrHyde1913",
       "verified_at": "2026-03-09"
     },
@@ -1131,7 +1013,10 @@
       "embed_url": "https://archive.org/embed/TheBat1926",
       "source": "Internet Archive",
       "confidence_score": 90,
-      "public_domain_evidence": ["release_year_pre_1928", "silent_film_public_domain"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "silent_film_public_domain"
+      ],
       "source_page": "https://archive.org/details/TheBat1926",
       "verified_at": "2026-03-09"
     },
@@ -1145,10 +1030,14 @@
       "embed_url": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "trusted_collection"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "trusted_collection"
+      ],
       "source_page": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
       "verified_at": "2026-03-09"
-    } ,  {
+    },
+    {
       "title": "The Sheik",
       "year": 1921,
       "creator": "George Melford",
@@ -1158,7 +1047,10 @@
       "embed_url": "https://archive.org/embed/TheSheik1921",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "trusted_collection"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "trusted_collection"
+      ],
       "source_page": "https://archive.org/details/TheSheik1921",
       "verified_at": "2026-03-09"
     },
@@ -1172,11 +1064,13 @@
       "embed_url": "https://archive.org/details/WayDownEast_201312",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "trusted_collection"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "trusted_collection"
+      ],
       "source_page": "https://archive.org/details/WayDownEast_201312",
       "verified_at": "2026-03-09"
     },
-
     {
       "title": "Carmen",
       "year": 1915,
@@ -1187,7 +1081,10 @@
       "embed_url": "https://archive.org/details/CarmenCBD",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "trusted_collection"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "trusted_collection"
+      ],
       "source_page": "https://archive.org/details/CarmenCBD",
       "verified_at": "2026-03-09"
     },
@@ -1201,10 +1098,14 @@
       "embed_url": "https://archive.org/embed/BrokenBlossoms",
       "source": "Internet Archive",
       "confidence_score": 100,
-      "public_domain_evidence": ["release_year_pre_1928", "trusted_collection"],
+      "public_domain_evidence": [
+        "release_year_pre_1928",
+        "trusted_collection"
+      ],
       "source_page": "https://archive.org/details/BrokenBlossoms",
       "verified_at": "2026-03-09"
-    } ,  {
+    },
+    {
       "title": "Charade",
       "year": 1963,
       "creator": "Stanley Donen",
