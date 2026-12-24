@@ -1,0 +1,1174 @@
+{
+  "version": 1,
+  "created": "2026-12-24",
+  "purpose": "Resolve streaming sources for curated US public-domain titles. This is a source-matching queue, not a claim that every uploaded Internet Archive copy is cleared.",
+  "excluded": [
+    {
+      "title": "Cimarron",
+      "year": 1931,
+      "reason": "The film was released in 1931, so it does not enter the US public domain until 2027 under the ordinary 95-year term. The 1930 copyright date alone is not enough to add it in 2026."
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Sherlock Jr.",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Navigator",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Girl Shy",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Hot Water",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Peter Pan",
+      "year": 1924,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Sea Hawk",
+      "year": 1924,
+      "category": "action",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Secrets",
+      "year": 1924,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "He Who Gets Slapped",
+      "year": 1924,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Dante's Inferno",
+      "year": 1924,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Freshman",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Merry Widow",
+      "year": 1925,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Stella Dallas",
+      "year": 1925,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Go West",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "His People",
+      "year": 1925,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Lovers in Quarantine",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Pretty Ladies",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Unholy Three",
+      "year": 1925,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "For Heaven's Sake",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Battling Butler",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Son of the Sheik",
+      "year": 1926,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Temptress",
+      "year": 1926,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Moana",
+      "year": 1926,
+      "category": "documentary",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "So This Is Paris",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Don Juan",
+      "year": 1926,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Cohens and Kellys",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Winning of Barbara Worth",
+      "year": 1926,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Metropolis",
+      "year": 1927,
+      "category": "scifi",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Jazz Singer",
+      "year": 1927,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Wings",
+      "year": 1927,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Sunrise: A Song of Two Humans",
+      "year": 1927,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Lodger: A Story of the London Fog",
+      "year": 1927,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The King of Kings",
+      "year": 1927,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "7th Heaven",
+      "year": 1927,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Battle of the Century",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Upstream",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Putting Pants on Philip",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Steamboat Willie",
+      "year": 1928,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Cameraman",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Lights of New York",
+      "year": 1928,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Circus",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Singing Fool",
+      "year": 1928,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Speedy",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "In Old Arizona",
+      "year": 1928,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Man Who Laughs",
+      "year": 1928,
+      "category": "horror",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Should Married Men Go Home?",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Wind",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Wedding March",
+      "year": 1928,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Crowd",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Last Command",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Street Angel",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Cocoanuts",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Broadway Melody",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Hollywood Revue of 1929",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Blackmail",
+      "year": 1929,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Hallelujah",
+      "year": 1929,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Wild Party",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Welcome Danger",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "On with the Show!",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Pandora's Box",
+      "year": 1929,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Show Boat",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Black Watch",
+      "year": 1929,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Spite Marriage",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Say It with Songs",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Dynamite",
+      "year": 1929,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Gold Diggers of Broadway",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Karnival Kid",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Barn Dance",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Opry House",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "When the Cat's Away",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Barnyard Battle",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Plowboy",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Mickey's Follies",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Mickey's Choo-Choo",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Jazz Fool",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Jungle Rhythm",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Haunted House",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Wild Waves",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "All Quiet on the Western Front",
+      "year": 1930,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "King of Jazz",
+      "year": 1930,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Animal Crackers",
+      "year": 1930,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Soup to Nuts",
+      "year": 1930,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Morocco",
+      "year": 1930,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Blue Angel",
+      "year": 1930,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Anna Christie",
+      "year": 1930,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Hell's Angels",
+      "year": 1930,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Big Trail",
+      "year": 1930,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Big House",
+      "year": 1930,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Murder!",
+      "year": 1930,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Free and Easy",
+      "year": 1930,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Divorcee",
+      "year": 1930,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Whoopee!",
+      "year": 1930,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Safety Last!",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Ten Commandments",
+      "year": 1923,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Pilgrim",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Our Hospitality",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Covered Wagon",
+      "year": 1923,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Scaramouche",
+      "year": 1923,
+      "category": "adventure",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "St. Louis Blues",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Popeye the Sailor Meets Sindbad the Sailor",
+      "year": 1936,
+      "category": "kids",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The House I Live In",
+      "year": 1945,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Middleton Family at the New York World's Fair",
+      "year": 1939,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Modesta",
+      "year": 1956,
+      "category": "drama",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Master Hands",
+      "year": 1936,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Memphis Belle: A Story of a Flying Fortress",
+      "year": 1944,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "All My Babies: A Midwife's Own Story",
+      "year": 1953,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Under Western Stars",
+      "year": 1938,
+      "category": "western",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Duck and Cover",
+      "year": 1951,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Hitch-Hiker",
+      "year": 1953,
+      "category": "noir",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Trance and Dance in Bali",
+      "year": 1939,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Within Our Gates",
+      "year": 1920,
+      "category": "drama",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "San Francisco earthquake and fire, April 18, 1906",
+      "year": 1906,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "President McKinley taking the oath",
+      "year": 1901,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "The Great Train Robbery",
+      "year": 1903,
+      "category": "western",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "Panorama of Machine Co. aisle, Westinghouse Co. works",
+      "year": 1904,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    },
+    {
+      "title": "May Irwin Kiss",
+      "year": 1896,
+      "category": "short",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked."
+    }
+  ]
+}
