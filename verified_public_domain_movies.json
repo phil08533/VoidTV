@@ -1,11 +1,11 @@
 {
-  "version": "3.0",
-  "updated": "2026-12-24T17:50:43.167658+00:00",
+  "version": "3.1",
+  "updated": "2026-12-24T17:51:46.049Z",
   "total_movies": 172,
   "source_info": {
     "primary": "Internet Archive (archive.org)",
-    "verification": "Automated confidence scoring — minimum 90% required for inclusion",
-    "disclaimer": "All content has been automatically verified as public domain via multi-signal confidence scoring. Films are embedded from archive.org — no files are hosted. For DMCA notices see dmca.html.",
+    "verification": "Existing entries plus curated Internet Archive title/year matches. Newly imported curated records have an accessible metadata record and playable video file; they are not legal certification of every added element in the digitized copy.",
+    "disclaimer": "Films are embedded from Internet Archive; VoidTV does not host the video files. Public-domain status concerns the underlying film in the United States. Individual digitized copies may include separately protected music, restoration work, subtitles, colorization, narration, or other additions. Curated records carry edition_copy_review_required=true and should be reviewed before commercial reuse.",
     "curated_import_note": "Curated candidates are matched against Internet Archive title/year metadata and playable files. edition_copy_review_required=true means the precise digitized copy still needs review for separately protected additions."
   },
   "categories": [
@@ -8634,5 +8634,6 @@
         "turner_video_12119"
       ]
     }
-  ]
+  ],
+  "unresolved_curated_candidate_count": 11
 }
