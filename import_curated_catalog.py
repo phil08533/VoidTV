@@ -47,7 +47,7 @@ def search_items(candidate):
     params = [
         ("q", query),
         ("fl[]", "identifier"), ("fl[]", "title"), ("fl[]", "year"),
-        ("fl[]", "creator"), ("fl[]", "collection"), ("fl[]", "licenseurl"),
+        ("fl[]", "creator"), ("fl[]", "collection"), ("fl[]", "licenseurl"), ("fl[]", "downloads"),
         ("rows", "50"), ("output", "json"),
     ]
     response = SESSION.get(SEARCH_URL, params=params, timeout=35)
@@ -115,6 +115,9 @@ def inspect_item(doc, candidate):
             "colorization, subtitles, narration, or other separately protected material."
         ),
         "available_video_files": playable[:5],
+        "archive_license_url": doc.get("licenseurl"),
+        "archive_collections": doc.get("collection"),
+        "archive_downloads": doc.get("downloads", 0),
     }, None
 
 def main():
@@ -147,15 +150,41 @@ def main():
                     elif reason:
                         reasons.append({"identifier": doc.get("identifier"), "reason": reason})
 
-                if len(inspected) == 1:
-                    added.append(inspected[0])
+                if inspected:
+                    def source_rank(movie):
+                        license_text = str(movie.get("archive_license_url") or "").lower()
+                        collections = movie.get("archive_collections") or []
+                        if isinstance(collections, str):
+                            collections = [collections]
+                        collection_text = " ".join(collections).lower()
+                        has_pd_license = any(token in license_text for token in (
+                            "publicdomain", "creativecommons.org/publicdomain", "cc0"
+                        ))
+                        trusted_collection = any(token in collection_text for token in (
+                            "prelinger", "feature_films", "silent_films", "gov.archives"
+                        ))
+                        try:
+                            downloads = int(movie.get("archive_downloads") or 0)
+                        except (TypeError, ValueError):
+                            downloads = 0
+                        return (int(has_pd_license), int(trusted_collection), downloads, movie["identifier"])
+
+                    # Prefer a copy with explicit PD/CC0 metadata, then a known
+                    # archive collection, then the most-used item. The selected
+                    # copy remains flagged for a human edition-rights check.
+                    inspected.sort(key=source_rank, reverse=True)
+                    selected = inspected[0]
+                    if len(inspected) > 1:
+                        selected["source_selection_note"] = (
+                            f"Selected from {len(inspected)} exact-title/year playable Archive items "
+                            "using PD-license, collection, and download-count signals. "
+                            "Human review of this exact copy is still required."
+                        )
+                        selected["alternative_archive_items"] = [
+                            m["identifier"] for m in inspected[1:11]
+                        ]
+                    added.append(selected)
                     existing.add(key)
-                elif len(inspected) > 1:
-                    review.append({
-                        **candidate,
-                        "review_status": "multiple_exact_playable_items",
-                        "matches": [{"identifier": m["identifier"], "source_page": m["source_page"]} for m in inspected],
-                    })
                 else:
                     review.append({**candidate, "review_status": "exact_match_not_playable", "reasons": reasons})
         except Exception as exc:
