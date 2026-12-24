@@ -1,11 +1,12 @@
 {
   "version": "3.0",
-  "updated": "2026-12-24T17:41:04.128Z",
-  "total_movies": 67,
+  "updated": "2026-12-24T17:46:09.701679+00:00",
+  "total_movies": 97,
   "source_info": {
     "primary": "Internet Archive (archive.org)",
     "verification": "Automated confidence scoring — minimum 90% required for inclusion",
-    "disclaimer": "All content has been automatically verified as public domain via multi-signal confidence scoring. Films are embedded from archive.org — no files are hosted. For DMCA notices see dmca.html."
+    "disclaimer": "All content has been automatically verified as public domain via multi-signal confidence scoring. Films are embedded from archive.org — no files are hosted. For DMCA notices see dmca.html.",
+    "curated_import_note": "Curated candidates are matched against Internet Archive title/year metadata and playable files. edition_copy_review_required=true means the precise digitized copy still needs review for separately protected additions."
   },
   "categories": [
     "horror",
@@ -19,14 +20,18 @@
     "kids"
   ],
   "category_counts": {
-    "drama": 14,
-    "documentary": 2,
+    "drama": 21,
+    "documentary": 6,
     "scifi": 2,
     "horror": 19,
-    "comedy": 3,
-    "kids": 21,
-    "action": 1,
-    "romance": 5
+    "comedy": 10,
+    "kids": 22,
+    "action": 2,
+    "romance": 7,
+    "western": 3,
+    "musical": 3,
+    "war": 1,
+    "short": 1
   },
   "movies": [
     {
@@ -1189,6 +1194,906 @@
       ],
       "source_page": "https://archive.org/details/The_Killer_Shrews",
       "verified_at": "2026-03-09"
+    },
+    {
+      "title": "Girl Shy",
+      "year": 1924,
+      "creator": [
+        "Fred C. Newmeyer",
+        "Carlton Griffin",
+        "Thomas J. Gray",
+        "Harold Lloyd",
+        "Tim Whelan",
+        "Richard Daniels",
+        "Sam Taylor",
+        "Jobyna Ralston",
+        "Ted Wilde"
+      ],
+      "identifier": "silent-girl-shy",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/silent-girl-shy",
+      "embed_url": "https://archive.org/embed/silent-girl-shy",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2020",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/silent-girl-shy",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Girl Shy.mkv",
+        "Girl Shy.mp4"
+      ]
+    },
+    {
+      "title": "Hot Water",
+      "year": 1924,
+      "creator": [
+        "Fred C. Newmeyer",
+        "Jobyna Ralston",
+        "Charles Stevenson",
+        "Thomas J. Gray",
+        "Harold Lloyd",
+        "Tim Whelan",
+        "Sam Taylor",
+        "Josephine Crowell",
+        "John Grey"
+      ],
+      "identifier": "silent-hot-water",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/silent-hot-water",
+      "embed_url": "https://archive.org/embed/silent-hot-water",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2020",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/silent-hot-water",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Hot Water.mkv",
+        "Hot Water.mp4"
+      ]
+    },
+    {
+      "title": "The Sea Hawk",
+      "year": 1924,
+      "creator": "Unknown",
+      "identifier": "my-movie_202006",
+      "category": "action",
+      "poster": "https://archive.org/services/img/my-movie_202006",
+      "embed_url": "https://archive.org/embed/my-movie_202006",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2020",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/my-movie_202006",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "My Movie.ia.mp4",
+        "My Movie.mp4"
+      ]
+    },
+    {
+      "title": "Secrets",
+      "year": 1924,
+      "creator": [
+        "Frances Marion",
+        "Rudolph Besier",
+        "Emily Fitzroy",
+        "May Edginton",
+        "Norma Talmadge",
+        "Patterson Dial",
+        "Frank Borzage",
+        "Eugene O'Brien"
+      ],
+      "identifier": "silent-secrets",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/silent-secrets",
+      "embed_url": "https://archive.org/embed/silent-secrets",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2020",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/silent-secrets",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Secrets.avi",
+        "Secrets.mp4"
+      ]
+    },
+    {
+      "title": "The Merry Widow",
+      "year": 1925,
+      "creator": "Erich Von Stroheim, Benjamin Glazer",
+      "identifier": "the-merry-widow-1925_202507",
+      "category": "romance",
+      "poster": "https://archive.org/services/img/the-merry-widow-1925_202507",
+      "embed_url": "https://archive.org/embed/the-merry-widow-1925_202507",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2021",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-merry-widow-1925_202507",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "The Merry Widow (1925) V. 2.mp4",
+        "The Merry Widow (1925).mp4"
+      ]
+    },
+    {
+      "title": "Stella Dallas",
+      "year": 1925,
+      "creator": "Henry King",
+      "identifier": "stella-dallas-1925",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/stella-dallas-1925",
+      "embed_url": "https://archive.org/embed/stella-dallas-1925",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2021",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/stella-dallas-1925",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Stella Dallas (1925).avi",
+        "Stella Dallas (1925).mp4"
+      ]
+    },
+    {
+      "title": "His People",
+      "year": 1925,
+      "creator": "Unknown",
+      "identifier": "his-people-universal-1925",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/his-people-universal-1925",
+      "embed_url": "https://archive.org/embed/his-people-universal-1925",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2021",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/his-people-universal-1925",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "His People (Universal, 1925).avi",
+        "His People (Universal, 1925).mp4"
+      ]
+    },
+    {
+      "title": "Pretty Ladies",
+      "year": 1925,
+      "creator": [
+        "Adela Rogers St. Johns",
+        "Ann Pennington",
+        "Joseph Farnham",
+        "Lilyan Tashman",
+        "Monta Bell",
+        "Zasu Pitts",
+        "Alice D.G. Miller",
+        "Tom Moore"
+      ],
+      "identifier": "silent-pretty-ladies",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/silent-pretty-ladies",
+      "embed_url": "https://archive.org/embed/silent-pretty-ladies",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2021",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/silent-pretty-ladies",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Pretty Ladies.mp4"
+      ]
+    },
+    {
+      "title": "For Heaven's Sake",
+      "year": 1926,
+      "creator": "Sam Taylor",
+      "identifier": "for-heavens-sake-1926-by-sam-taylor",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/for-heavens-sake-1926-by-sam-taylor",
+      "embed_url": "https://archive.org/embed/for-heavens-sake-1926-by-sam-taylor",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2022",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/for-heavens-sake-1926-by-sam-taylor",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "For.Heavens.Sake.1926.1080p.WEBRip.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "The Son of the Sheik",
+      "year": 1926,
+      "creator": "George Fitzmaurice",
+      "identifier": "the-son-of-the-sheik-1926-by-george-fitzmaurice",
+      "category": "romance",
+      "poster": "https://archive.org/services/img/the-son-of-the-sheik-1926-by-george-fitzmaurice",
+      "embed_url": "https://archive.org/embed/the-son-of-the-sheik-1926-by-george-fitzmaurice",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2022",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-son-of-the-sheik-1926-by-george-fitzmaurice",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "The.Son.Of.The.Sheik.1926.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "Moana",
+      "year": 1926,
+      "creator": "Robert J. Flaherty",
+      "identifier": "moana-1926-by-robert-j.-flaherty",
+      "category": "documentary",
+      "poster": "https://archive.org/services/img/moana-1926-by-robert-j.-flaherty",
+      "embed_url": "https://archive.org/embed/moana-1926-by-robert-j.-flaherty",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2022",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/moana-1926-by-robert-j.-flaherty",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Moana.1926.1080p.BluRay.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "So This Is Paris",
+      "year": 1926,
+      "creator": "Ernst Lubitsch",
+      "identifier": "so-this-is-paris-1926-by-ernst-lubitsch",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/so-this-is-paris-1926-by-ernst-lubitsch",
+      "embed_url": "https://archive.org/embed/so-this-is-paris-1926-by-ernst-lubitsch",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2022",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/so-this-is-paris-1926-by-ernst-lubitsch",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "So.This.Is.Paris.1926.1080p.WEBRip.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "The Winning of Barbara Worth",
+      "year": 1926,
+      "creator": "Henry King",
+      "identifier": "the-winning-of-barbara-worth-1926-by-henry-king",
+      "category": "western",
+      "poster": "https://archive.org/services/img/the-winning-of-barbara-worth-1926-by-henry-king",
+      "embed_url": "https://archive.org/embed/the-winning-of-barbara-worth-1926-by-henry-king",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2022",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-winning-of-barbara-worth-1926-by-henry-king",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "The.Winning.Of.Barbara.Worth.1926.1080p.WEBRip.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "Sunrise: A Song of Two Humans",
+      "year": 1927,
+      "creator": "F. W. Murnau, Carl Mayer",
+      "identifier": "sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd",
+      "embed_url": "https://archive.org/embed/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2023",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Sunrise.A.Song.Of.Two.Humans.1927.720p.BluRay.x264-HDCLUB [PublicHD].mkv",
+        "Sunrise.A.Song.Of.Two.Humans.1927.720p.BluRay.x264-HDCLUB [PublicHD].mp4"
+      ]
+    },
+    {
+      "title": "Pandora's Box",
+      "year": 1929,
+      "creator": "Georg Wilhelm Pabst",
+      "identifier": "pandoras-box-1929-by-georg-wilhelm-pabst",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/pandoras-box-1929-by-georg-wilhelm-pabst",
+      "embed_url": "https://archive.org/embed/pandoras-box-1929-by-georg-wilhelm-pabst",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2025",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/pandoras-box-1929-by-georg-wilhelm-pabst",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Pandoras.Box.1929.1080p.BluRay.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "Show Boat",
+      "year": 1929,
+      "creator": [
+        "Joseph Schildkraut",
+        "Arch Heath",
+        "Tom Reed",
+        "Otis Harlan",
+        "Emily Fitzroy",
+        "Harry A. Pollard",
+        "Charles Kenyon",
+        "Edward J. Montaigne",
+        "Edna Ferber",
+        "Laura La Plante"
+      ],
+      "identifier": "show-boat_1929",
+      "category": "musical",
+      "poster": "https://archive.org/services/img/show-boat_1929",
+      "embed_url": "https://archive.org/embed/show-boat_1929",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2025",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/show-boat_1929",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "show-boat_1929.ia.mp4",
+        "show-boat_1929.mp4"
+      ]
+    },
+    {
+      "title": "Dynamite",
+      "year": 1929,
+      "creator": "Cecil B. Demille",
+      "identifier": "dynamite_202501",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/dynamite_202501",
+      "embed_url": "https://archive.org/embed/dynamite_202501",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2025",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/dynamite_202501",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "Dynamite.mp4"
+      ]
+    },
+    {
+      "title": "The Haunted House",
+      "year": 1929,
+      "creator": "Walt Disney Studios",
+      "identifier": "the-haunted-house-1929",
+      "category": "kids",
+      "poster": "https://archive.org/services/img/the-haunted-house-1929",
+      "embed_url": "https://archive.org/embed/the-haunted-house-1929",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2025",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-haunted-house-1929",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "The Haunted House (1929).mp4",
+        "The Haunted House (1929).webm"
+      ]
+    },
+    {
+      "title": "Soup to Nuts",
+      "year": 1930,
+      "creator": "Unknown",
+      "identifier": "soup-to-nuts-1930",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/soup-to-nuts-1930",
+      "embed_url": "https://archive.org/embed/soup-to-nuts-1930",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2026",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/soup-to-nuts-1930",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "0 Soup to Nuts ( Short film - 1930 ftrailer.mp4",
+        "Soup to Nuts (1930).ia.mp4",
+        "Soup to Nuts (1930).mp4"
+      ]
+    },
+    {
+      "title": "Hell's Angels",
+      "year": 1930,
+      "creator": [
+        "Joseph Moncure March",
+        "Howard Estabrook",
+        "Jean Harlow",
+        "James Hall",
+        "Ben Lyon",
+        "John Darrow",
+        "Howard Hughes",
+        "Harry Behn",
+        "Marshall Neilan",
+        "James Whale",
+        "Edmund Goulding"
+      ],
+      "identifier": "hells-angels_1930",
+      "category": "war",
+      "poster": "https://archive.org/services/img/hells-angels_1930",
+      "embed_url": "https://archive.org/embed/hells-angels_1930",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2026",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/hells-angels_1930",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "hells-angels_1930.ia.mp4",
+        "hells-angels_1930.mp4"
+      ]
+    },
+    {
+      "title": "Free and Easy",
+      "year": 1930,
+      "creator": [
+        "Robert Montgomery",
+        "Richard Schayer",
+        "Buster Keaton",
+        "Edward Sedgwick",
+        "Al Boasberg",
+        "Anita Page",
+        "Trixie Friganza",
+        "Paul Dickey"
+      ],
+      "identifier": "free-and-easy_1930",
+      "category": "comedy",
+      "poster": "https://archive.org/services/img/free-and-easy_1930",
+      "embed_url": "https://archive.org/embed/free-and-easy_1930",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2026",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/free-and-easy_1930",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "free-and-easy_1930.ia.mp4",
+        "free-and-easy_1930.mp4"
+      ]
+    },
+    {
+      "title": "The Divorcee",
+      "year": 1930,
+      "creator": [
+        "John Meehan",
+        "Nick Grinde",
+        "Robert Montgomery",
+        "Robert Z. Leonard",
+        "Ursula Parrott",
+        "Conrad Nagel",
+        "Chester Morris",
+        "Zelda Sears",
+        "Norma Shearer"
+      ],
+      "identifier": "the-divorcee_1930",
+      "category": "drama",
+      "poster": "https://archive.org/services/img/the-divorcee_1930",
+      "embed_url": "https://archive.org/embed/the-divorcee_1930",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2026",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-divorcee_1930",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "the-divorcee_1930.ia.mp4",
+        "the-divorcee_1930.mp4"
+      ]
+    },
+    {
+      "title": "Whoopee!",
+      "year": 1930,
+      "creator": [
+        "Eddie Cantor",
+        "Eleanor Hunt",
+        "William Anthony McGuire",
+        "Owen Davis",
+        "Ethel Shutta",
+        "Paul Gregory",
+        "William M. Conselman",
+        "Thornton Freeland"
+      ],
+      "identifier": "whoopee_1930",
+      "category": "musical",
+      "poster": "https://archive.org/services/img/whoopee_1930",
+      "embed_url": "https://archive.org/embed/whoopee_1930",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2026",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/whoopee_1930",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "whoopee_1930.ia.mp4",
+        "whoopee_1930.mp4"
+      ]
+    },
+    {
+      "title": "The Covered Wagon",
+      "year": 1923,
+      "creator": "James Cruze",
+      "identifier": "the-covered-wagon-1923-by-james-cruze",
+      "category": "western",
+      "poster": "https://archive.org/services/img/the-covered-wagon-1923-by-james-cruze",
+      "embed_url": "https://archive.org/embed/the-covered-wagon-1923-by-james-cruze",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Duke PD Day 2019",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/the-covered-wagon-1923-by-james-cruze",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "The.Covered.Wagon.1923.1080p.BluRay.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
+      "title": "St. Louis Blues",
+      "year": 1929,
+      "creator": [
+        "Dudley Murphy",
+        "Bessie Smith",
+        "Hall Johnson Choir",
+        "Jimmy Mordecai",
+        "Isabel Washington"
+      ],
+      "identifier": "st-louis-blues_1929",
+      "category": "musical",
+      "poster": "https://archive.org/services/img/st-louis-blues_1929",
+      "embed_url": "https://archive.org/embed/st-louis-blues_1929",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/st-louis-blues_1929",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "st-louis-blues_1929.ia.mp4",
+        "st-louis-blues_1929.mp4"
+      ]
+    },
+    {
+      "title": "Under Western Stars",
+      "year": 1938,
+      "creator": "Sol C. Siegel",
+      "identifier": "UnderWesternStars",
+      "category": "western",
+      "poster": "https://archive.org/services/img/UnderWesternStars",
+      "embed_url": "https://archive.org/embed/UnderWesternStars",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/UnderWesternStars",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "UnderWesternStars.avi",
+        "UnderWesternStars.mp4",
+        "UnderWesternStars.ogv",
+        "UnderWesternStars_512kb.mp4"
+      ]
+    },
+    {
+      "title": "San Francisco earthquake and fire, April 18, 1906",
+      "year": 1906,
+      "creator": "United States. Library of Congress",
+      "identifier": "loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906",
+      "category": "documentary",
+      "poster": "https://archive.org/services/img/loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906",
+      "embed_url": "https://archive.org/embed/loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "00007947.ia.mp4",
+        "00007947.mp4"
+      ]
+    },
+    {
+      "title": "President McKinley taking the oath",
+      "year": 1901,
+      "creator": "United States. Library of Congress",
+      "identifier": "loc-film-00694336-president-mckinley-taking-the-oath",
+      "category": "documentary",
+      "poster": "https://archive.org/services/img/loc-film-00694336-president-mckinley-taking-the-oath",
+      "embed_url": "https://archive.org/embed/loc-film-00694336-president-mckinley-taking-the-oath",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/loc-film-00694336-president-mckinley-taking-the-oath",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "01906619.ia.mp4",
+        "01906619.mp4"
+      ]
+    },
+    {
+      "title": "Panorama of Machine Co. aisle, Westinghouse Co. works",
+      "year": 1904,
+      "creator": "United States. Library of Congress",
+      "identifier": "loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works",
+      "category": "documentary",
+      "poster": "https://archive.org/services/img/loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works",
+      "embed_url": "https://archive.org/embed/loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "2122.ia.mp4",
+        "2122.mp4"
+      ]
+    },
+    {
+      "title": "May Irwin Kiss",
+      "year": 1896,
+      "creator": "Thomas Edison",
+      "identifier": "CEP00115",
+      "category": "short",
+      "poster": "https://archive.org/services/img/CEP00115",
+      "embed_url": "https://archive.org/embed/CEP00115",
+      "source": "Internet Archive",
+      "confidence_score": 95,
+      "public_domain_evidence": [
+        "Library of Congress Public Domain Film Collection",
+        "exact_archive_title_and_year_match",
+        "archive_item_metadata_accessible",
+        "playable_video_file_present"
+      ],
+      "source_page": "https://archive.org/details/CEP00115",
+      "verified_at": "2026-12-24",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "edition_copy_review_required": true,
+      "edition_copy_review_note": "The underlying film title has a documented US public-domain basis. Review this exact Archive copy for newly added music, restoration, colorization, subtitles, narration, or other separately protected material.",
+      "available_video_files": [
+        "CEP00115.mpg",
+        "CEP00115.ogv",
+        "CEP00115_512kb.mp4"
+      ]
     }
   ]
 }

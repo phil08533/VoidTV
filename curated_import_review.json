@@ -1,0 +1,2467 @@
+{
+  "updated": "2026-12-24T17:46:09.703443+00:00",
+  "candidate_count": 116,
+  "added_count": 30,
+  "already_in_catalog_count": 0,
+  "manual_review_count": 86,
+  "added": [
+    {
+      "title": "Girl Shy",
+      "year": 1924,
+      "identifier": "silent-girl-shy",
+      "source_page": "https://archive.org/details/silent-girl-shy"
+    },
+    {
+      "title": "Hot Water",
+      "year": 1924,
+      "identifier": "silent-hot-water",
+      "source_page": "https://archive.org/details/silent-hot-water"
+    },
+    {
+      "title": "The Sea Hawk",
+      "year": 1924,
+      "identifier": "my-movie_202006",
+      "source_page": "https://archive.org/details/my-movie_202006"
+    },
+    {
+      "title": "Secrets",
+      "year": 1924,
+      "identifier": "silent-secrets",
+      "source_page": "https://archive.org/details/silent-secrets"
+    },
+    {
+      "title": "The Merry Widow",
+      "year": 1925,
+      "identifier": "the-merry-widow-1925_202507",
+      "source_page": "https://archive.org/details/the-merry-widow-1925_202507"
+    },
+    {
+      "title": "Stella Dallas",
+      "year": 1925,
+      "identifier": "stella-dallas-1925",
+      "source_page": "https://archive.org/details/stella-dallas-1925"
+    },
+    {
+      "title": "His People",
+      "year": 1925,
+      "identifier": "his-people-universal-1925",
+      "source_page": "https://archive.org/details/his-people-universal-1925"
+    },
+    {
+      "title": "Pretty Ladies",
+      "year": 1925,
+      "identifier": "silent-pretty-ladies",
+      "source_page": "https://archive.org/details/silent-pretty-ladies"
+    },
+    {
+      "title": "For Heaven's Sake",
+      "year": 1926,
+      "identifier": "for-heavens-sake-1926-by-sam-taylor",
+      "source_page": "https://archive.org/details/for-heavens-sake-1926-by-sam-taylor"
+    },
+    {
+      "title": "The Son of the Sheik",
+      "year": 1926,
+      "identifier": "the-son-of-the-sheik-1926-by-george-fitzmaurice",
+      "source_page": "https://archive.org/details/the-son-of-the-sheik-1926-by-george-fitzmaurice"
+    },
+    {
+      "title": "Moana",
+      "year": 1926,
+      "identifier": "moana-1926-by-robert-j.-flaherty",
+      "source_page": "https://archive.org/details/moana-1926-by-robert-j.-flaherty"
+    },
+    {
+      "title": "So This Is Paris",
+      "year": 1926,
+      "identifier": "so-this-is-paris-1926-by-ernst-lubitsch",
+      "source_page": "https://archive.org/details/so-this-is-paris-1926-by-ernst-lubitsch"
+    },
+    {
+      "title": "The Winning of Barbara Worth",
+      "year": 1926,
+      "identifier": "the-winning-of-barbara-worth-1926-by-henry-king",
+      "source_page": "https://archive.org/details/the-winning-of-barbara-worth-1926-by-henry-king"
+    },
+    {
+      "title": "Sunrise: A Song of Two Humans",
+      "year": 1927,
+      "identifier": "sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd",
+      "source_page": "https://archive.org/details/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd"
+    },
+    {
+      "title": "Pandora's Box",
+      "year": 1929,
+      "identifier": "pandoras-box-1929-by-georg-wilhelm-pabst",
+      "source_page": "https://archive.org/details/pandoras-box-1929-by-georg-wilhelm-pabst"
+    },
+    {
+      "title": "Show Boat",
+      "year": 1929,
+      "identifier": "show-boat_1929",
+      "source_page": "https://archive.org/details/show-boat_1929"
+    },
+    {
+      "title": "Dynamite",
+      "year": 1929,
+      "identifier": "dynamite_202501",
+      "source_page": "https://archive.org/details/dynamite_202501"
+    },
+    {
+      "title": "The Haunted House",
+      "year": 1929,
+      "identifier": "the-haunted-house-1929",
+      "source_page": "https://archive.org/details/the-haunted-house-1929"
+    },
+    {
+      "title": "Soup to Nuts",
+      "year": 1930,
+      "identifier": "soup-to-nuts-1930",
+      "source_page": "https://archive.org/details/soup-to-nuts-1930"
+    },
+    {
+      "title": "Hell's Angels",
+      "year": 1930,
+      "identifier": "hells-angels_1930",
+      "source_page": "https://archive.org/details/hells-angels_1930"
+    },
+    {
+      "title": "Free and Easy",
+      "year": 1930,
+      "identifier": "free-and-easy_1930",
+      "source_page": "https://archive.org/details/free-and-easy_1930"
+    },
+    {
+      "title": "The Divorcee",
+      "year": 1930,
+      "identifier": "the-divorcee_1930",
+      "source_page": "https://archive.org/details/the-divorcee_1930"
+    },
+    {
+      "title": "Whoopee!",
+      "year": 1930,
+      "identifier": "whoopee_1930",
+      "source_page": "https://archive.org/details/whoopee_1930"
+    },
+    {
+      "title": "The Covered Wagon",
+      "year": 1923,
+      "identifier": "the-covered-wagon-1923-by-james-cruze",
+      "source_page": "https://archive.org/details/the-covered-wagon-1923-by-james-cruze"
+    },
+    {
+      "title": "St. Louis Blues",
+      "year": 1929,
+      "identifier": "st-louis-blues_1929",
+      "source_page": "https://archive.org/details/st-louis-blues_1929"
+    },
+    {
+      "title": "Under Western Stars",
+      "year": 1938,
+      "identifier": "UnderWesternStars",
+      "source_page": "https://archive.org/details/UnderWesternStars"
+    },
+    {
+      "title": "San Francisco earthquake and fire, April 18, 1906",
+      "year": 1906,
+      "identifier": "loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906",
+      "source_page": "https://archive.org/details/loc-film-00694425-san-francisco-earthquake-and-fire-april-18-1906"
+    },
+    {
+      "title": "President McKinley taking the oath",
+      "year": 1901,
+      "identifier": "loc-film-00694336-president-mckinley-taking-the-oath",
+      "source_page": "https://archive.org/details/loc-film-00694336-president-mckinley-taking-the-oath"
+    },
+    {
+      "title": "Panorama of Machine Co. aisle, Westinghouse Co. works",
+      "year": 1904,
+      "identifier": "loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works",
+      "source_page": "https://archive.org/details/loc-film-96522104-panorama-of-machine-co-aisle-westinghouse-co-works"
+    },
+    {
+      "title": "May Irwin Kiss",
+      "year": 1896,
+      "identifier": "CEP00115",
+      "source_page": "https://archive.org/details/CEP00115"
+    }
+  ],
+  "manual_review": [
+    {
+      "title": "Sherlock Jr.",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "turner_video_11480",
+          "source_page": "https://archive.org/details/turner_video_11480"
+        },
+        {
+          "identifier": "turner_video_115885",
+          "source_page": "https://archive.org/details/turner_video_115885"
+        },
+        {
+          "identifier": "silent-sherlock-jr-",
+          "source_page": "https://archive.org/details/silent-sherlock-jr-"
+        },
+        {
+          "identifier": "turner_video_108183",
+          "source_page": "https://archive.org/details/turner_video_108183"
+        },
+        {
+          "identifier": "sherlockjr1924_201909",
+          "source_page": "https://archive.org/details/sherlockjr1924_201909"
+        },
+        {
+          "identifier": "sherlock.-jr.-1924.1080p",
+          "source_page": "https://archive.org/details/sherlock.-jr.-1924.1080p"
+        },
+        {
+          "identifier": "sherlock-jr_202506",
+          "source_page": "https://archive.org/details/sherlock-jr_202506"
+        },
+        {
+          "identifier": "sherlock-jr-1924-tmdb992",
+          "source_page": "https://archive.org/details/sherlock-jr-1924-tmdb992"
+        },
+        {
+          "identifier": "sherlock-jr.-1924-by-buster-keaton",
+          "source_page": "https://archive.org/details/sherlock-jr.-1924-by-buster-keaton"
+        }
+      ]
+    },
+    {
+      "title": "The Navigator",
+      "year": 1924,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "01-nav-24093220",
+          "source_page": "https://archive.org/details/01-nav-24093220"
+        },
+        {
+          "identifier": "the-navigator-1924-tmdb32318",
+          "source_page": "https://archive.org/details/the-navigator-1924-tmdb32318"
+        },
+        {
+          "identifier": "the-navigator-1924-by-donald-crisp-and-buster-keaton",
+          "source_page": "https://archive.org/details/the-navigator-1924-by-donald-crisp-and-buster-keaton"
+        },
+        {
+          "identifier": "the-navigator-1924_202507",
+          "source_page": "https://archive.org/details/the-navigator-1924_202507"
+        },
+        {
+          "identifier": "the-navigator",
+          "source_page": "https://archive.org/details/the-navigator"
+        }
+      ]
+    },
+    {
+      "title": "Peter Pan",
+      "year": 1924,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "silent-peter-pan",
+          "source_page": "https://archive.org/details/silent-peter-pan"
+        },
+        {
+          "identifier": "peter-pan-1924-by-herbert-brenon",
+          "source_page": "https://archive.org/details/peter-pan-1924-by-herbert-brenon"
+        }
+      ]
+    },
+    {
+      "title": "He Who Gets Slapped",
+      "year": 1924,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "he-who-gets-slapped-1924_202509",
+          "source_page": "https://archive.org/details/he-who-gets-slapped-1924_202509"
+        },
+        {
+          "identifier": "he-who-gets-slapped-1924-tmdb27511",
+          "source_page": "https://archive.org/details/he-who-gets-slapped-1924-tmdb27511"
+        },
+        {
+          "identifier": "he-who-gets-slapped-1924-corrected-frame-rate",
+          "source_page": "https://archive.org/details/he-who-gets-slapped-1924-corrected-frame-rate"
+        },
+        {
+          "identifier": "he-who-gets-slapped_202101",
+          "source_page": "https://archive.org/details/he-who-gets-slapped_202101"
+        },
+        {
+          "identifier": "silent-he-who-gets-slapped",
+          "source_page": "https://archive.org/details/silent-he-who-gets-slapped"
+        }
+      ]
+    },
+    {
+      "title": "Dante's Inferno",
+      "year": 1924,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2020",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2020",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "The Freshman",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-freshman-1925_202401",
+          "source_page": "https://archive.org/details/the-freshman-1925_202401"
+        },
+        {
+          "identifier": "silent-the-freshman",
+          "source_page": "https://archive.org/details/silent-the-freshman"
+        },
+        {
+          "identifier": "the-freshman-1925-by-fred-c.-newmeyer",
+          "source_page": "https://archive.org/details/the-freshman-1925-by-fred-c.-newmeyer"
+        }
+      ]
+    },
+    {
+      "title": "Go West",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "go-west-1925-by-buster-keaton",
+          "source_page": "https://archive.org/details/go-west-1925-by-buster-keaton"
+        },
+        {
+          "identifier": "turner_video_393073",
+          "source_page": "https://archive.org/details/turner_video_393073"
+        },
+        {
+          "identifier": "silent-go-west",
+          "source_page": "https://archive.org/details/silent-go-west"
+        },
+        {
+          "identifier": "go-west-1925",
+          "source_page": "https://archive.org/details/go-west-1925"
+        }
+      ]
+    },
+    {
+      "title": "Lovers in Quarantine",
+      "year": 1925,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "The Unholy Three",
+      "year": 1925,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2021",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2021",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-unholy-three",
+          "source_page": "https://archive.org/details/the-unholy-three"
+        },
+        {
+          "identifier": "the.unholy.three.1925",
+          "source_page": "https://archive.org/details/the.unholy.three.1925"
+        },
+        {
+          "identifier": "silent-the-unholy-three",
+          "source_page": "https://archive.org/details/silent-the-unholy-three"
+        }
+      ]
+    },
+    {
+      "title": "Battling Butler",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "battling-butler-1926-by-buster-keaton",
+          "source_page": "https://archive.org/details/battling-butler-1926-by-buster-keaton"
+        },
+        {
+          "identifier": "turner_video_393060",
+          "source_page": "https://archive.org/details/turner_video_393060"
+        }
+      ]
+    },
+    {
+      "title": "The Temptress",
+      "year": 1926,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Don Juan",
+      "year": 1926,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "don-juan-1926",
+          "source_page": "https://archive.org/details/don-juan-1926"
+        },
+        {
+          "identifier": "don-juan-1926_202507",
+          "source_page": "https://archive.org/details/don-juan-1926_202507"
+        },
+        {
+          "identifier": "don-juan-265",
+          "source_page": "https://archive.org/details/don-juan-265"
+        },
+        {
+          "identifier": "rec-20231117071332",
+          "source_page": "https://archive.org/details/rec-20231117071332"
+        }
+      ]
+    },
+    {
+      "title": "The Cohens and Kellys",
+      "year": 1926,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2022",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2022",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Metropolis",
+      "year": 1927,
+      "category": "scifi",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "metropolis-1927-tmdb19",
+          "source_page": "https://archive.org/details/metropolis-1927-tmdb19"
+        },
+        {
+          "identifier": "metropolis_202511",
+          "source_page": "https://archive.org/details/metropolis_202511"
+        },
+        {
+          "identifier": "20260916043211",
+          "source_page": "https://archive.org/details/20260916043211"
+        }
+      ]
+    },
+    {
+      "title": "The Jazz Singer",
+      "year": 1927,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-jazz-singer-1927",
+          "source_page": "https://archive.org/details/the-jazz-singer-1927"
+        },
+        {
+          "identifier": "the-jazz-singer-1927-by-alan-crosland",
+          "source_page": "https://archive.org/details/the-jazz-singer-1927-by-alan-crosland"
+        },
+        {
+          "identifier": "the-jazz-singer-1927_202301",
+          "source_page": "https://archive.org/details/the-jazz-singer-1927_202301"
+        },
+        {
+          "identifier": "the-jazz-singer_1927",
+          "source_page": "https://archive.org/details/the-jazz-singer_1927"
+        }
+      ]
+    },
+    {
+      "title": "Wings",
+      "year": 1927,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "1-wings-rec-20240211033720",
+          "source_page": "https://archive.org/details/1-wings-rec-20240211033720"
+        },
+        {
+          "identifier": "wings-1927",
+          "source_page": "https://archive.org/details/wings-1927"
+        },
+        {
+          "identifier": "turner_video_47521",
+          "source_page": "https://archive.org/details/turner_video_47521"
+        },
+        {
+          "identifier": "turner_video_19",
+          "source_page": "https://archive.org/details/turner_video_19"
+        },
+        {
+          "identifier": "wings-1927-by-william-a.-wellman",
+          "source_page": "https://archive.org/details/wings-1927-by-william-a.-wellman"
+        },
+        {
+          "identifier": "wings_1927",
+          "source_page": "https://archive.org/details/wings_1927"
+        },
+        {
+          "identifier": "wings.1927.1080p.bluray.x264-cinefile",
+          "source_page": "https://archive.org/details/wings.1927.1080p.bluray.x264-cinefile"
+        }
+      ]
+    },
+    {
+      "title": "The Lodger: A Story of the London Fog",
+      "year": 1927,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-lodger-a-story-of-the-london-fog-1927",
+          "source_page": "https://archive.org/details/the-lodger-a-story-of-the-london-fog-1927"
+        },
+        {
+          "identifier": "produce_202311",
+          "source_page": "https://archive.org/details/produce_202311"
+        },
+        {
+          "identifier": "turner_video_83006",
+          "source_page": "https://archive.org/details/turner_video_83006"
+        },
+        {
+          "identifier": "the-lodger-a-story-of-the-london-fog-1927-tmdb2760",
+          "source_page": "https://archive.org/details/the-lodger-a-story-of-the-london-fog-1927-tmdb2760"
+        },
+        {
+          "identifier": "turner_video_83007",
+          "source_page": "https://archive.org/details/turner_video_83007"
+        },
+        {
+          "identifier": "turner_video_11176",
+          "source_page": "https://archive.org/details/turner_video_11176"
+        },
+        {
+          "identifier": "turner_video_11175",
+          "source_page": "https://archive.org/details/turner_video_11175"
+        },
+        {
+          "identifier": "the.-lodger.-a.-story.-of.-the.-london.-fog.-1927",
+          "source_page": "https://archive.org/details/the.-lodger.-a.-story.-of.-the.-london.-fog.-1927"
+        }
+      ]
+    },
+    {
+      "title": "The King of Kings",
+      "year": 1927,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "el-rey-de-reyes-1927",
+          "source_page": "https://archive.org/details/el-rey-de-reyes-1927"
+        },
+        {
+          "identifier": "THEKINGOFKINGS1927SilentFilm",
+          "source_page": "https://archive.org/details/THEKINGOFKINGS1927SilentFilm"
+        },
+        {
+          "identifier": "TheKingOfKings1927ByCecilB.DeMille",
+          "source_page": "https://archive.org/details/TheKingOfKings1927ByCecilB.DeMille"
+        },
+        {
+          "identifier": "the-king-of-kings-1927-by-cecil-b.-de-mille",
+          "source_page": "https://archive.org/details/the-king-of-kings-1927-by-cecil-b.-de-mille"
+        },
+        {
+          "identifier": "the-king-of-kings_1927",
+          "source_page": "https://archive.org/details/the-king-of-kings_1927"
+        }
+      ]
+    },
+    {
+      "title": "7th Heaven",
+      "year": 1927,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "7th-heaven-1927_202506",
+          "source_page": "https://archive.org/details/7th-heaven-1927_202506"
+        },
+        {
+          "identifier": "7th-heaven",
+          "source_page": "https://archive.org/details/7th-heaven"
+        },
+        {
+          "identifier": "7th-heaven-1927-tmdb82474",
+          "source_page": "https://archive.org/details/7th-heaven-1927-tmdb82474"
+        },
+        {
+          "identifier": "7th-heaven-1927-by-frank-borzage",
+          "source_page": "https://archive.org/details/7th-heaven-1927-by-frank-borzage"
+        },
+        {
+          "identifier": "7th-heaven-1927-blu-ray-remux-1080",
+          "source_page": "https://archive.org/details/7th-heaven-1927-blu-ray-remux-1080"
+        }
+      ]
+    },
+    {
+      "title": "The Battle of the Century",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-battle-of-the-century_1927",
+          "source_page": "https://archive.org/details/the-battle-of-the-century_1927"
+        },
+        {
+          "identifier": "the-battle-of-the-century_202606",
+          "source_page": "https://archive.org/details/the-battle-of-the-century_202606"
+        }
+      ]
+    },
+    {
+      "title": "Upstream",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "upstream-1927-480p",
+          "source_page": "https://archive.org/details/upstream-1927-480p"
+        },
+        {
+          "identifier": "upstream_1927",
+          "source_page": "https://archive.org/details/upstream_1927"
+        }
+      ]
+    },
+    {
+      "title": "Putting Pants on Philip",
+      "year": 1927,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2023",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2023",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "putting-pants-on-philip-1927-tmdb50901",
+          "source_page": "https://archive.org/details/putting-pants-on-philip-1927-tmdb50901"
+        },
+        {
+          "identifier": "putting-pants-on-philip",
+          "source_page": "https://archive.org/details/putting-pants-on-philip"
+        },
+        {
+          "identifier": "putting-pants-on-philip_1927",
+          "source_page": "https://archive.org/details/putting-pants-on-philip_1927"
+        }
+      ]
+    },
+    {
+      "title": "Steamboat Willie",
+      "year": 1928,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "img-2279_202302",
+          "source_page": "https://archive.org/details/img-2279_202302"
+        },
+        {
+          "identifier": "steamboatwillie_202604",
+          "source_page": "https://archive.org/details/steamboatwillie_202604"
+        },
+        {
+          "identifier": "steamboat-willie-1928-by-walt-disney_202401",
+          "source_page": "https://archive.org/details/steamboat-willie-1928-by-walt-disney_202401"
+        },
+        {
+          "identifier": "steamboat-willie-1928-by-walt-disney_202407",
+          "source_page": "https://archive.org/details/steamboat-willie-1928-by-walt-disney_202407"
+        },
+        {
+          "identifier": "01-steamboat-willie_202410",
+          "source_page": "https://archive.org/details/01-steamboat-willie_202410"
+        },
+        {
+          "identifier": "videoplayback-4_20260207",
+          "source_page": "https://archive.org/details/videoplayback-4_20260207"
+        },
+        {
+          "identifier": "steamboat-willie-1928-by-walt-disney-and-ub-iwerks.webm.-1080p.vp-9",
+          "source_page": "https://archive.org/details/steamboat-willie-1928-by-walt-disney-and-ub-iwerks.webm.-1080p.vp-9"
+        },
+        {
+          "identifier": "a-1-t-00_20250307",
+          "source_page": "https://archive.org/details/a-1-t-00_20250307"
+        },
+        {
+          "identifier": "Steamboat-Willie-1928_202610",
+          "source_page": "https://archive.org/details/Steamboat-Willie-1928_202610"
+        },
+        {
+          "identifier": "steamboat-willie-1928-by-walt-disney-and-ub-iwerks",
+          "source_page": "https://archive.org/details/steamboat-willie-1928-by-walt-disney-and-ub-iwerks"
+        },
+        {
+          "identifier": "steamboat-willie_1928",
+          "source_page": "https://archive.org/details/steamboat-willie_1928"
+        },
+        {
+          "identifier": "steamboat-willie-1928_202406",
+          "source_page": "https://archive.org/details/steamboat-willie-1928_202406"
+        },
+        {
+          "identifier": "steamboat-willie_20240223",
+          "source_page": "https://archive.org/details/steamboat-willie_20240223"
+        },
+        {
+          "identifier": "steamboat-willie_1928_202607",
+          "source_page": "https://archive.org/details/steamboat-willie_1928_202607"
+        }
+      ]
+    },
+    {
+      "title": "The Cameraman",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-cameraman-28",
+          "source_page": "https://archive.org/details/the-cameraman-28"
+        },
+        {
+          "identifier": "TheCameramanWBusterKeatonFULLHDVideoDailymotion",
+          "source_page": "https://archive.org/details/TheCameramanWBusterKeatonFULLHDVideoDailymotion"
+        },
+        {
+          "identifier": "the-cameraman_1928",
+          "source_page": "https://archive.org/details/the-cameraman_1928"
+        },
+        {
+          "identifier": "the-cameraman-1928-tmdb31411",
+          "source_page": "https://archive.org/details/the-cameraman-1928-tmdb31411"
+        },
+        {
+          "identifier": "the-cameraman-1928-by-buster-keaton",
+          "source_page": "https://archive.org/details/the-cameraman-1928-by-buster-keaton"
+        },
+        {
+          "identifier": "the-cameraman-1928_202409",
+          "source_page": "https://archive.org/details/the-cameraman-1928_202409"
+        },
+        {
+          "identifier": "the-cameraman-1928_202507",
+          "source_page": "https://archive.org/details/the-cameraman-1928_202507"
+        }
+      ]
+    },
+    {
+      "title": "Lights of New York",
+      "year": 1928,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "lights-of-new-york_1928",
+          "source_page": "https://archive.org/details/lights-of-new-york_1928"
+        },
+        {
+          "identifier": "lights-of-new-york-1928_202507",
+          "source_page": "https://archive.org/details/lights-of-new-york-1928_202507"
+        }
+      ]
+    },
+    {
+      "title": "The Circus",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-passion-of-joan-of-arc-1928-tmdb780",
+          "source_page": "https://archive.org/details/the-passion-of-joan-of-arc-1928-tmdb780"
+        },
+        {
+          "identifier": "the-passion-of-joan-of-arc_202511",
+          "source_page": "https://archive.org/details/the-passion-of-joan-of-arc_202511"
+        },
+        {
+          "identifier": "passion-joan-of-arc",
+          "source_page": "https://archive.org/details/passion-joan-of-arc"
+        },
+        {
+          "identifier": "the-passion-of-joan-of-arc-1928-by-carl-theodor-dreyer",
+          "source_page": "https://archive.org/details/the-passion-of-joan-of-arc-1928-by-carl-theodor-dreyer"
+        }
+      ]
+    },
+    {
+      "title": "The Singing Fool",
+      "year": 1928,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Speedy",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "speedy_1928",
+          "source_page": "https://archive.org/details/speedy_1928"
+        },
+        {
+          "identifier": "speedytest_202602",
+          "source_page": "https://archive.org/details/speedytest_202602"
+        },
+        {
+          "identifier": "speedy-1928-by-ted-wilde",
+          "source_page": "https://archive.org/details/speedy-1928-by-ted-wilde"
+        }
+      ]
+    },
+    {
+      "title": "In Old Arizona",
+      "year": 1928,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "in-old-arizona-1928-by-irving-cummings-and-raoul-walsh",
+          "source_page": "https://archive.org/details/in-old-arizona-1928-by-irving-cummings-and-raoul-walsh"
+        },
+        {
+          "identifier": "in.-old.-arizona.-1928.1080p.-blu-ray.x-264.-aac-yts.-mx",
+          "source_page": "https://archive.org/details/in.-old.-arizona.-1928.1080p.-blu-ray.x-264.-aac-yts.-mx"
+        }
+      ]
+    },
+    {
+      "title": "The Man Who Laughs",
+      "year": 1928,
+      "category": "horror",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-man-who-laughs-1928-by-paul-leni",
+          "source_page": "https://archive.org/details/the-man-who-laughs-1928-by-paul-leni"
+        },
+        {
+          "identifier": "the-man-who-laughs-1928-1080p-blu-ray-x-265-ghost",
+          "source_page": "https://archive.org/details/the-man-who-laughs-1928-1080p-blu-ray-x-265-ghost"
+        }
+      ]
+    },
+    {
+      "title": "Should Married Men Go Home?",
+      "year": 1928,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "should-married-men-go-home_1928",
+          "source_page": "https://archive.org/details/should-married-men-go-home_1928"
+        },
+        {
+          "identifier": "should-married-men-go-home-1928-tmdb48738",
+          "source_page": "https://archive.org/details/should-married-men-go-home-1928-tmdb48738"
+        }
+      ]
+    },
+    {
+      "title": "The Wind",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-wind_1928",
+          "source_page": "https://archive.org/details/the-wind_1928"
+        },
+        {
+          "identifier": "the-wind-1928_202505",
+          "source_page": "https://archive.org/details/the-wind-1928_202505"
+        }
+      ]
+    },
+    {
+      "title": "The Wedding March",
+      "year": 1928,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-wedding-march_1928",
+          "source_page": "https://archive.org/details/the-wedding-march_1928"
+        },
+        {
+          "identifier": "the-wedding-march-1928-tmdb42537",
+          "source_page": "https://archive.org/details/the-wedding-march-1928-tmdb42537"
+        }
+      ]
+    },
+    {
+      "title": "The Crowd",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "1-rec-20240206141746",
+          "source_page": "https://archive.org/details/1-rec-20240206141746"
+        },
+        {
+          "identifier": "TheCrowd1928",
+          "source_page": "https://archive.org/details/TheCrowd1928"
+        },
+        {
+          "identifier": "1928-the-crowd",
+          "source_page": "https://archive.org/details/1928-the-crowd"
+        },
+        {
+          "identifier": "the.-crowd.-1928.-king.-vidor-drama.-720p.x-264-classics",
+          "source_page": "https://archive.org/details/the.-crowd.-1928.-king.-vidor-drama.-720p.x-264-classics"
+        }
+      ]
+    },
+    {
+      "title": "The Last Command",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "01-rec-20240217025140",
+          "source_page": "https://archive.org/details/01-rec-20240217025140"
+        },
+        {
+          "identifier": "the-last-command-1928-by-josef-von-sternberg",
+          "source_page": "https://archive.org/details/the-last-command-1928-by-josef-von-sternberg"
+        },
+        {
+          "identifier": "the-last-command_1928",
+          "source_page": "https://archive.org/details/the-last-command_1928"
+        },
+        {
+          "identifier": "the-last-command-1928-tmdb52679",
+          "source_page": "https://archive.org/details/the-last-command-1928-tmdb52679"
+        },
+        {
+          "identifier": "the-last-command_202506",
+          "source_page": "https://archive.org/details/the-last-command_202506"
+        },
+        {
+          "identifier": "the-last-command",
+          "source_page": "https://archive.org/details/the-last-command"
+        }
+      ]
+    },
+    {
+      "title": "Street Angel",
+      "year": 1928,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2024",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2024",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "street-angel-1928-by-frank-borzage",
+          "source_page": "https://archive.org/details/street-angel-1928-by-frank-borzage"
+        },
+        {
+          "identifier": "street-angel-fox-film-corporation-1928",
+          "source_page": "https://archive.org/details/street-angel-fox-film-corporation-1928"
+        },
+        {
+          "identifier": "street-angel-1928",
+          "source_page": "https://archive.org/details/street-angel-1928"
+        },
+        {
+          "identifier": "street-angel_1928",
+          "source_page": "https://archive.org/details/street-angel_1928"
+        }
+      ]
+    },
+    {
+      "title": "The Cocoanuts",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-cocoanuts",
+          "source_page": "https://archive.org/details/the-cocoanuts"
+        },
+        {
+          "identifier": "the-cocoanuts_202504",
+          "source_page": "https://archive.org/details/the-cocoanuts_202504"
+        },
+        {
+          "identifier": "the-cocoanuts-1929-robert-florey-and-joseph-santley",
+          "source_page": "https://archive.org/details/the-cocoanuts-1929-robert-florey-and-joseph-santley"
+        },
+        {
+          "identifier": "the-cocoanuts-1929-tmdb20625",
+          "source_page": "https://archive.org/details/the-cocoanuts-1929-tmdb20625"
+        },
+        {
+          "identifier": "the-cocoanuts_1929",
+          "source_page": "https://archive.org/details/the-cocoanuts_1929"
+        },
+        {
+          "identifier": "the-cocoanuts-1929_202412",
+          "source_page": "https://archive.org/details/the-cocoanuts-1929_202412"
+        }
+      ]
+    },
+    {
+      "title": "The Broadway Melody",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-broadway-melody-1929-by-harry-beaumont",
+          "source_page": "https://archive.org/details/the-broadway-melody-1929-by-harry-beaumont"
+        },
+        {
+          "identifier": "the-broadway-melody_1929",
+          "source_page": "https://archive.org/details/the-broadway-melody_1929"
+        },
+        {
+          "identifier": "the-broadway-melody-1929-tmdb65203",
+          "source_page": "https://archive.org/details/the-broadway-melody-1929-tmdb65203"
+        }
+      ]
+    },
+    {
+      "title": "The Hollywood Revue of 1929",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-hollywood-revue-of-1929_1929",
+          "source_page": "https://archive.org/details/the-hollywood-revue-of-1929_1929"
+        },
+        {
+          "identifier": "the-hollywood-revue-of-1929_202610",
+          "source_page": "https://archive.org/details/the-hollywood-revue-of-1929_202610"
+        }
+      ]
+    },
+    {
+      "title": "Blackmail",
+      "year": 1929,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "blackmail-1929-by-alfred-hitchcock",
+          "source_page": "https://archive.org/details/blackmail-1929-by-alfred-hitchcock"
+        },
+        {
+          "identifier": "blackmail_1929",
+          "source_page": "https://archive.org/details/blackmail_1929"
+        },
+        {
+          "identifier": "turner_video_11487",
+          "source_page": "https://archive.org/details/turner_video_11487"
+        }
+      ]
+    },
+    {
+      "title": "Hallelujah",
+      "year": 1929,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "hallelujah_1929",
+          "source_page": "https://archive.org/details/hallelujah_1929"
+        },
+        {
+          "identifier": "hallelujah-1929-4-k-hd-upscale-full-movie-2160p-24fps-vp-9-lq-128kbit-aac",
+          "source_page": "https://archive.org/details/hallelujah-1929-4-k-hd-upscale-full-movie-2160p-24fps-vp-9-lq-128kbit-aac"
+        },
+        {
+          "identifier": "hallelujah-1929-by-king-vidor",
+          "source_page": "https://archive.org/details/hallelujah-1929-by-king-vidor"
+        }
+      ]
+    },
+    {
+      "title": "The Wild Party",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-wild-party_1929",
+          "source_page": "https://archive.org/details/the-wild-party_1929"
+        },
+        {
+          "identifier": "the-wild-party_1929_202506",
+          "source_page": "https://archive.org/details/the-wild-party_1929_202506"
+        }
+      ]
+    },
+    {
+      "title": "Welcome Danger",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "welcome-danger.webm.-480p.vp-9",
+          "source_page": "https://archive.org/details/welcome-danger.webm.-480p.vp-9"
+        },
+        {
+          "identifier": "welcome-danger-1929",
+          "source_page": "https://archive.org/details/welcome-danger-1929"
+        },
+        {
+          "identifier": "welcome-danger_1929",
+          "source_page": "https://archive.org/details/welcome-danger_1929"
+        }
+      ]
+    },
+    {
+      "title": "On with the Show!",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "on-with-the-show_1929",
+          "source_page": "https://archive.org/details/on-with-the-show_1929"
+        },
+        {
+          "identifier": "on-with-the-show-1929",
+          "source_page": "https://archive.org/details/on-with-the-show-1929"
+        }
+      ]
+    },
+    {
+      "title": "The Black Watch",
+      "year": 1929,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-black-watch",
+          "source_page": "https://archive.org/details/the-black-watch"
+        },
+        {
+          "identifier": "the-black-watch_1929",
+          "source_page": "https://archive.org/details/the-black-watch_1929"
+        },
+        {
+          "identifier": "rec-20231215161834",
+          "source_page": "https://archive.org/details/rec-20231215161834"
+        },
+        {
+          "identifier": "the-black-watch-1929-720p",
+          "source_page": "https://archive.org/details/the-black-watch-1929-720p"
+        },
+        {
+          "identifier": "the-black-watch-1929-tmdb206034",
+          "source_page": "https://archive.org/details/the-black-watch-1929-tmdb206034"
+        },
+        {
+          "identifier": "the-black-watch-1929-by-john-ford",
+          "source_page": "https://archive.org/details/the-black-watch-1929-by-john-ford"
+        }
+      ]
+    },
+    {
+      "title": "Spite Marriage",
+      "year": 1929,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "spite-marriage-1929",
+          "source_page": "https://archive.org/details/spite-marriage-1929"
+        },
+        {
+          "identifier": "spite-marriage_1929",
+          "source_page": "https://archive.org/details/spite-marriage_1929"
+        },
+        {
+          "identifier": "spite-marriage-1929-by-edward-sedgwick-and-buster-keaton",
+          "source_page": "https://archive.org/details/spite-marriage-1929-by-edward-sedgwick-and-buster-keaton"
+        },
+        {
+          "identifier": "spite-marriage-1929_202412",
+          "source_page": "https://archive.org/details/spite-marriage-1929_202412"
+        }
+      ]
+    },
+    {
+      "title": "Say It with Songs",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Gold Diggers of Broadway",
+      "year": 1929,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "The Karnival Kid",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-karnival-kid_1929",
+          "source_page": "https://archive.org/details/the-karnival-kid_1929"
+        },
+        {
+          "identifier": "the-karnival-kid-1929",
+          "source_page": "https://archive.org/details/the-karnival-kid-1929"
+        }
+      ]
+    },
+    {
+      "title": "The Barn Dance",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "The-Barn-Dance-1929_202611",
+          "source_page": "https://archive.org/details/The-Barn-Dance-1929_202611"
+        },
+        {
+          "identifier": "the-barn-dance",
+          "source_page": "https://archive.org/details/the-barn-dance"
+        },
+        {
+          "identifier": "TheBarnDance",
+          "source_page": "https://archive.org/details/TheBarnDance"
+        },
+        {
+          "identifier": "the-barn-dance_1929",
+          "source_page": "https://archive.org/details/the-barn-dance_1929"
+        },
+        {
+          "identifier": "the-barn-dance-1929",
+          "source_page": "https://archive.org/details/the-barn-dance-1929"
+        }
+      ]
+    },
+    {
+      "title": "The Opry House",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "img-1578",
+          "source_page": "https://archive.org/details/img-1578"
+        },
+        {
+          "identifier": "the-opry-house_1929",
+          "source_page": "https://archive.org/details/the-opry-house_1929"
+        },
+        {
+          "identifier": "the-opry-house",
+          "source_page": "https://archive.org/details/the-opry-house"
+        },
+        {
+          "identifier": "the-opry-house-1929_202412",
+          "source_page": "https://archive.org/details/the-opry-house-1929_202412"
+        }
+      ]
+    },
+    {
+      "title": "When the Cat's Away",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "when-the-cats-away-1929_202607",
+          "source_page": "https://archive.org/details/when-the-cats-away-1929_202607"
+        },
+        {
+          "identifier": "when-the-cats-away_1929",
+          "source_page": "https://archive.org/details/when-the-cats-away_1929"
+        },
+        {
+          "identifier": "when-the-cats-away-1929",
+          "source_page": "https://archive.org/details/when-the-cats-away-1929"
+        }
+      ]
+    },
+    {
+      "title": "The Barnyard Battle",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-barnyard-battle-1929",
+          "source_page": "https://archive.org/details/the-barnyard-battle-1929"
+        },
+        {
+          "identifier": "the-barnyard-battle_1929",
+          "source_page": "https://archive.org/details/the-barnyard-battle_1929"
+        }
+      ]
+    },
+    {
+      "title": "The Plowboy",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-plowboy-1929",
+          "source_page": "https://archive.org/details/the-plowboy-1929"
+        },
+        {
+          "identifier": "the-plowboy_1929",
+          "source_page": "https://archive.org/details/the-plowboy_1929"
+        }
+      ]
+    },
+    {
+      "title": "Mickey's Follies",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "mickeys-follies_1929",
+          "source_page": "https://archive.org/details/mickeys-follies_1929"
+        },
+        {
+          "identifier": "10-mickeys-follies-1929",
+          "source_page": "https://archive.org/details/10-mickeys-follies-1929"
+        },
+        {
+          "identifier": "mickeys-follies-1929-1",
+          "source_page": "https://archive.org/details/mickeys-follies-1929-1"
+        }
+      ]
+    },
+    {
+      "title": "Mickey's Choo-Choo",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "mickeys-choo-choo-1929_202609",
+          "source_page": "https://archive.org/details/mickeys-choo-choo-1929_202609"
+        },
+        {
+          "identifier": "mickeys-choo-choo-1929",
+          "source_page": "https://archive.org/details/mickeys-choo-choo-1929"
+        },
+        {
+          "identifier": "mickeys-choochoo_1929",
+          "source_page": "https://archive.org/details/mickeys-choochoo_1929"
+        }
+      ]
+    },
+    {
+      "title": "The Jazz Fool",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "dailymotion_x8pnuyp_600x448",
+          "source_page": "https://archive.org/details/dailymotion_x8pnuyp_600x448"
+        },
+        {
+          "identifier": "the-jazz-fool_1929",
+          "source_page": "https://archive.org/details/the-jazz-fool_1929"
+        },
+        {
+          "identifier": "the-jazz-fool-1929",
+          "source_page": "https://archive.org/details/the-jazz-fool-1929"
+        }
+      ]
+    },
+    {
+      "title": "Jungle Rhythm",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "jungle-rhythm-1929",
+          "source_page": "https://archive.org/details/jungle-rhythm-1929"
+        },
+        {
+          "identifier": "jungle-rhythm_1929",
+          "source_page": "https://archive.org/details/jungle-rhythm_1929"
+        }
+      ]
+    },
+    {
+      "title": "Wild Waves",
+      "year": 1929,
+      "category": "kids",
+      "rights_basis": "Duke PD Day 2025",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2025",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "wild-waves-1929",
+          "source_page": "https://archive.org/details/wild-waves-1929"
+        },
+        {
+          "identifier": "wild-waves_1929",
+          "source_page": "https://archive.org/details/wild-waves_1929"
+        }
+      ]
+    },
+    {
+      "title": "All Quiet on the Western Front",
+      "year": 1930,
+      "category": "war",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "all.-quiet.on.the.-western.-front.-1930.720p.-br-rip.-en-sub.x-264-mulvacoded",
+          "source_page": "https://archive.org/details/all.-quiet.on.the.-western.-front.-1930.720p.-br-rip.-en-sub.x-264-mulvacoded"
+        },
+        {
+          "identifier": "all-quiet-on-the-western-front-1930_202407",
+          "source_page": "https://archive.org/details/all-quiet-on-the-western-front-1930_202407"
+        },
+        {
+          "identifier": "All.Quiet.on.the.Western.Front.1930_201605",
+          "source_page": "https://archive.org/details/All.Quiet.on.the.Western.Front.1930_201605"
+        },
+        {
+          "identifier": "all-quiet-on-the-western-front-1930-tmdb143",
+          "source_page": "https://archive.org/details/all-quiet-on-the-western-front-1930-tmdb143"
+        },
+        {
+          "identifier": "all.-quiet.-on.-the.-western.-front.-1930",
+          "source_page": "https://archive.org/details/all.-quiet.-on.-the.-western.-front.-1930"
+        }
+      ]
+    },
+    {
+      "title": "King of Jazz",
+      "year": 1930,
+      "category": "musical",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "king-of-jazz-1930-tmdb108213",
+          "source_page": "https://archive.org/details/king-of-jazz-1930-tmdb108213"
+        },
+        {
+          "identifier": "king-of-jazz_1930",
+          "source_page": "https://archive.org/details/king-of-jazz_1930"
+        },
+        {
+          "identifier": "KingofJazz1930",
+          "source_page": "https://archive.org/details/KingofJazz1930"
+        },
+        {
+          "identifier": "king-of-jazz-1930",
+          "source_page": "https://archive.org/details/king-of-jazz-1930"
+        },
+        {
+          "identifier": "king-of-jazz-1930-pdd26",
+          "source_page": "https://archive.org/details/king-of-jazz-1930-pdd26"
+        }
+      ]
+    },
+    {
+      "title": "Animal Crackers",
+      "year": 1930,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "animal-crackers_202309",
+          "source_page": "https://archive.org/details/animal-crackers_202309"
+        },
+        {
+          "identifier": "animal-crackers-1930-tmdb13913",
+          "source_page": "https://archive.org/details/animal-crackers-1930-tmdb13913"
+        },
+        {
+          "identifier": "animal-crackers_1930",
+          "source_page": "https://archive.org/details/animal-crackers_1930"
+        },
+        {
+          "identifier": "marx-brothers-1930-animal-crackers_202601",
+          "source_page": "https://archive.org/details/marx-brothers-1930-animal-crackers_202601"
+        },
+        {
+          "identifier": "marx-brothers-animal-crackers",
+          "source_page": "https://archive.org/details/marx-brothers-animal-crackers"
+        }
+      ]
+    },
+    {
+      "title": "Morocco",
+      "year": 1930,
+      "category": "romance",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "morocco-30-1538596735589",
+          "source_page": "https://archive.org/details/morocco-30-1538596735589"
+        },
+        {
+          "identifier": "morocco-1930-hd",
+          "source_page": "https://archive.org/details/morocco-1930-hd"
+        },
+        {
+          "identifier": "morocco_202108",
+          "source_page": "https://archive.org/details/morocco_202108"
+        },
+        {
+          "identifier": "morocco_1930",
+          "source_page": "https://archive.org/details/morocco_1930"
+        },
+        {
+          "identifier": "morocco-1930",
+          "source_page": "https://archive.org/details/morocco-1930"
+        },
+        {
+          "identifier": "morocco-1930-tmdb42641",
+          "source_page": "https://archive.org/details/morocco-1930-tmdb42641"
+        }
+      ]
+    },
+    {
+      "title": "The Blue Angel",
+      "year": 1930,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-blue-angel_1930",
+          "source_page": "https://archive.org/details/the-blue-angel_1930"
+        },
+        {
+          "identifier": "turner_video_11440",
+          "source_page": "https://archive.org/details/turner_video_11440"
+        },
+        {
+          "identifier": "turner_video_47522",
+          "source_page": "https://archive.org/details/turner_video_47522"
+        },
+        {
+          "identifier": "the-blue-angel-1930-tmdb228",
+          "source_page": "https://archive.org/details/the-blue-angel-1930-tmdb228"
+        },
+        {
+          "identifier": "the-blue-angel-1930",
+          "source_page": "https://archive.org/details/the-blue-angel-1930"
+        },
+        {
+          "identifier": "the.-blue.-angel.-1930.-repack.-1080p.-blu-ray.x-264.-aac",
+          "source_page": "https://archive.org/details/the.-blue.-angel.-1930.-repack.-1080p.-blu-ray.x-264.-aac"
+        }
+      ]
+    },
+    {
+      "title": "Anna Christie",
+      "year": 1930,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "anna-christie-1930-tmdb42812",
+          "source_page": "https://archive.org/details/anna-christie-1930-tmdb42812"
+        },
+        {
+          "identifier": "anna-christie_1930",
+          "source_page": "https://archive.org/details/anna-christie_1930"
+        },
+        {
+          "identifier": "anna-christie_202601",
+          "source_page": "https://archive.org/details/anna-christie_202601"
+        }
+      ]
+    },
+    {
+      "title": "The Big Trail",
+      "year": 1930,
+      "category": "western",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-big-trail-1930-under-5-gb",
+          "source_page": "https://archive.org/details/the-big-trail-1930-under-5-gb"
+        },
+        {
+          "identifier": "the-big-trail-1930-tmdb42640",
+          "source_page": "https://archive.org/details/the-big-trail-1930-tmdb42640"
+        },
+        {
+          "identifier": "the-big-trail_1930",
+          "source_page": "https://archive.org/details/the-big-trail_1930"
+        },
+        {
+          "identifier": "the-big-trail",
+          "source_page": "https://archive.org/details/the-big-trail"
+        },
+        {
+          "identifier": "the-big-trail-1930_202601",
+          "source_page": "https://archive.org/details/the-big-trail-1930_202601"
+        },
+        {
+          "identifier": "the-big-trail-1930",
+          "source_page": "https://archive.org/details/the-big-trail-1930"
+        }
+      ]
+    },
+    {
+      "title": "The Big House",
+      "year": 1930,
+      "category": "crime",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "videoplayback-1_20261210_1530",
+          "source_page": "https://archive.org/details/videoplayback-1_20261210_1530"
+        },
+        {
+          "identifier": "the.big.house.1930",
+          "source_page": "https://archive.org/details/the.big.house.1930"
+        },
+        {
+          "identifier": "the-big-house_1930",
+          "source_page": "https://archive.org/details/the-big-house_1930"
+        }
+      ]
+    },
+    {
+      "title": "Murder!",
+      "year": 1930,
+      "category": "thriller",
+      "rights_basis": "Duke PD Day 2026",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "murder_1930",
+          "source_page": "https://archive.org/details/murder_1930"
+        },
+        {
+          "identifier": "murder-1930",
+          "source_page": "https://archive.org/details/murder-1930"
+        }
+      ]
+    },
+    {
+      "title": "Safety Last!",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "safety-last-1923-tmdb22596",
+          "source_page": "https://archive.org/details/safety-last-1923-tmdb22596"
+        },
+        {
+          "identifier": "safety-last-1923",
+          "source_page": "https://archive.org/details/safety-last-1923"
+        },
+        {
+          "identifier": "safety-last-final_202506",
+          "source_page": "https://archive.org/details/safety-last-final_202506"
+        },
+        {
+          "identifier": "safety-last-1923-by-fred-c.-newmeyer-and-sam-taylor",
+          "source_page": "https://archive.org/details/safety-last-1923-by-fred-c.-newmeyer-and-sam-taylor"
+        },
+        {
+          "identifier": "silent-safety-last",
+          "source_page": "https://archive.org/details/silent-safety-last"
+        }
+      ]
+    },
+    {
+      "title": "The Ten Commandments",
+      "year": 1923,
+      "category": "drama",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "silent-the-ten-commandments",
+          "source_page": "https://archive.org/details/silent-the-ten-commandments"
+        },
+        {
+          "identifier": "12-0_20250609",
+          "source_page": "https://archive.org/details/12-0_20250609"
+        },
+        {
+          "identifier": "TheTenCommandments1923NR_201503",
+          "source_page": "https://archive.org/details/TheTenCommandments1923NR_201503"
+        }
+      ]
+    },
+    {
+      "title": "The Pilgrim",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-pilgrim-1923-tmdb53430",
+          "source_page": "https://archive.org/details/the-pilgrim-1923-tmdb53430"
+        },
+        {
+          "identifier": "silent-the-pilgrim",
+          "source_page": "https://archive.org/details/silent-the-pilgrim"
+        }
+      ]
+    },
+    {
+      "title": "Our Hospitality",
+      "year": 1923,
+      "category": "comedy",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "turner_video_391130",
+          "source_page": "https://archive.org/details/turner_video_391130"
+        },
+        {
+          "identifier": "our-hospitality-1923-tmdb701",
+          "source_page": "https://archive.org/details/our-hospitality-1923-tmdb701"
+        },
+        {
+          "identifier": "our-hospitality-1923-by-buster-keaton-and-john-g.-blystone",
+          "source_page": "https://archive.org/details/our-hospitality-1923-by-buster-keaton-and-john-g.-blystone"
+        },
+        {
+          "identifier": "turner_video_11478",
+          "source_page": "https://archive.org/details/turner_video_11478"
+        }
+      ]
+    },
+    {
+      "title": "Scaramouche",
+      "year": 1923,
+      "category": "adventure",
+      "rights_basis": "Duke PD Day 2019",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2019",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "scaramouche-1923-tmdb97716",
+          "source_page": "https://archive.org/details/scaramouche-1923-tmdb97716"
+        },
+        {
+          "identifier": "scaramouche-1923",
+          "source_page": "https://archive.org/details/scaramouche-1923"
+        }
+      ]
+    },
+    {
+      "title": "Popeye the Sailor Meets Sindbad the Sailor",
+      "year": 1936,
+      "category": "kids",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "popeye-the-sailor-meets-sindbad-the-sailor-1936-by-dave-fleischer",
+          "source_page": "https://archive.org/details/popeye-the-sailor-meets-sindbad-the-sailor-1936-by-dave-fleischer"
+        },
+        {
+          "identifier": "popeye-the-sailor-meets-sindbad-the-sailor-1936",
+          "source_page": "https://archive.org/details/popeye-the-sailor-meets-sindbad-the-sailor-1936"
+        }
+      ]
+    },
+    {
+      "title": "The House I Live In",
+      "year": 1945,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "THE_HOUSE_I_LIVE_IN",
+          "source_page": "https://archive.org/details/THE_HOUSE_I_LIVE_IN"
+        },
+        {
+          "identifier": "200500_The_House_I_Live_In",
+          "source_page": "https://archive.org/details/200500_The_House_I_Live_In"
+        },
+        {
+          "identifier": "TheHouseILiveIn",
+          "source_page": "https://archive.org/details/TheHouseILiveIn"
+        },
+        {
+          "identifier": "the-house-i-live-in-1945",
+          "source_page": "https://archive.org/details/the-house-i-live-in-1945"
+        }
+      ]
+    },
+    {
+      "title": "The Middleton Family at the New York World's Fair",
+      "year": 1939,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-middleton-family-1939",
+          "source_page": "https://archive.org/details/the-middleton-family-1939"
+        },
+        {
+          "identifier": "middleton_family_at_the_worlds_fair",
+          "source_page": "https://archive.org/details/middleton_family_at_the_worlds_fair"
+        },
+        {
+          "identifier": "middleton_family_worlds_fair_1939",
+          "source_page": "https://archive.org/details/middleton_family_worlds_fair_1939"
+        }
+      ]
+    },
+    {
+      "title": "Modesta",
+      "year": 1956,
+      "category": "drama",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Master Hands",
+      "year": 1936,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "master-hands-1936",
+          "source_page": "https://archive.org/details/master-hands-1936"
+        },
+        {
+          "identifier": "1315_Master_Hands_M7250_00_49_25_00",
+          "source_page": "https://archive.org/details/1315_Master_Hands_M7250_00_49_25_00"
+        },
+        {
+          "identifier": "0555_Master_Hands_18_27_28_00",
+          "source_page": "https://archive.org/details/0555_Master_Hands_18_27_28_00"
+        }
+      ]
+    },
+    {
+      "title": "The Memphis Belle: A Story of a Flying Fortress",
+      "year": 1944,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "the-memphis-belle-a-story-of-a-flying-fortress-1944",
+          "source_page": "https://archive.org/details/the-memphis-belle-a-story-of-a-flying-fortress-1944"
+        },
+        {
+          "identifier": "TheMemphisBelleAStoryofaFlyingFortress",
+          "source_page": "https://archive.org/details/TheMemphisBelleAStoryofaFlyingFortress"
+        }
+      ]
+    },
+    {
+      "title": "All My Babies: A Midwife's Own Story",
+      "year": 1953,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Duck and Cover",
+      "year": 1951,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "0771_Duck_and_Cover_12_33_20_12",
+          "source_page": "https://archive.org/details/0771_Duck_and_Cover_12_33_20_12"
+        },
+        {
+          "identifier": "duck_and_cover_ipod",
+          "source_page": "https://archive.org/details/duck_and_cover_ipod"
+        },
+        {
+          "identifier": "gov.ntis.ava11109vnb1",
+          "source_page": "https://archive.org/details/gov.ntis.ava11109vnb1"
+        },
+        {
+          "identifier": "DuckandC1951",
+          "source_page": "https://archive.org/details/DuckandC1951"
+        }
+      ]
+    },
+    {
+      "title": "The Hitch-Hiker",
+      "year": 1953,
+      "category": "noir",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "turner_video_192",
+          "source_page": "https://archive.org/details/turner_video_192"
+        },
+        {
+          "identifier": "the-hitch-hiker-1953_202510",
+          "source_page": "https://archive.org/details/the-hitch-hiker-1953_202510"
+        },
+        {
+          "identifier": "the-hitch-hiker-1953_202606",
+          "source_page": "https://archive.org/details/the-hitch-hiker-1953_202606"
+        },
+        {
+          "identifier": "TheHitchHiker1953_201901",
+          "source_page": "https://archive.org/details/TheHitchHiker1953_201901"
+        },
+        {
+          "identifier": "Hitch_Hiker",
+          "source_page": "https://archive.org/details/Hitch_Hiker"
+        },
+        {
+          "identifier": "the-hitch-hiker-1953-by-ida-lupino",
+          "source_page": "https://archive.org/details/the-hitch-hiker-1953-by-ida-lupino"
+        },
+        {
+          "identifier": "the-hitch-hiker-1953_202307",
+          "source_page": "https://archive.org/details/the-hitch-hiker-1953_202307"
+        },
+        {
+          "identifier": "turner_video_82560",
+          "source_page": "https://archive.org/details/turner_video_82560"
+        }
+      ]
+    },
+    {
+      "title": "Trance and Dance in Bali",
+      "year": 1939,
+      "category": "documentary",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "no_exact_archive_match"
+    },
+    {
+      "title": "Within Our Gates",
+      "year": 1920,
+      "category": "drama",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "within_our_gates",
+          "source_page": "https://archive.org/details/within_our_gates"
+        },
+        {
+          "identifier": "turner_video_11475",
+          "source_page": "https://archive.org/details/turner_video_11475"
+        },
+        {
+          "identifier": "within-our-gates-1920",
+          "source_page": "https://archive.org/details/within-our-gates-1920"
+        },
+        {
+          "identifier": "silent-within-our-gates",
+          "source_page": "https://archive.org/details/silent-within-our-gates"
+        },
+        {
+          "identifier": "within-our-gates-1920_202510",
+          "source_page": "https://archive.org/details/within-our-gates-1920_202510"
+        },
+        {
+          "identifier": "within-our-gates-1920_202603",
+          "source_page": "https://archive.org/details/within-our-gates-1920_202603"
+        },
+        {
+          "identifier": "within-our-gates-1920-by-oscar-micheaux",
+          "source_page": "https://archive.org/details/within-our-gates-1920-by-oscar-micheaux"
+        }
+      ]
+    },
+    {
+      "title": "The Great Train Robbery",
+      "year": 1903,
+      "category": "western",
+      "rights_basis": "Library of Congress Public Domain Film Collection",
+      "rights_source": "https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/",
+      "jurisdiction": "US",
+      "status": "pending_archive_source_match",
+      "note": "Do not publish until an exact Internet Archive item, matching year/title, playable video file, and the specific copy's added-material rights have been checked.",
+      "review_status": "multiple_exact_playable_items",
+      "matches": [
+        {
+          "identifier": "fc-fc-3898",
+          "source_page": "https://archive.org/details/fc-fc-3898"
+        },
+        {
+          "identifier": "the-great-train-robbery-1903_202610",
+          "source_page": "https://archive.org/details/the-great-train-robbery-1903_202610"
+        },
+        {
+          "identifier": "TheGreatTrainRobbery1903_201307",
+          "source_page": "https://archive.org/details/TheGreatTrainRobbery1903_201307"
+        },
+        {
+          "identifier": "silent-the-great-train-robbery",
+          "source_page": "https://archive.org/details/silent-the-great-train-robbery"
+        },
+        {
+          "identifier": "TheGreatTrainRobbery_555",
+          "source_page": "https://archive.org/details/TheGreatTrainRobbery_555"
+        },
+        {
+          "identifier": "the-great-train-robbery-1903_202605",
+          "source_page": "https://archive.org/details/the-great-train-robbery-1903_202605"
+        },
+        {
+          "identifier": "turner_video_12119",
+          "source_page": "https://archive.org/details/turner_video_12119"
+        },
+        {
+          "identifier": "the-great-train-robbery-1903",
+          "source_page": "https://archive.org/details/the-great-train-robbery-1903"
+        },
+        {
+          "identifier": "the-great-train-robbery-1903_202609",
+          "source_page": "https://archive.org/details/the-great-train-robbery-1903_202609"
+        },
+        {
+          "identifier": "the-great-train-robbery-1903-tmdb5698",
+          "source_page": "https://archive.org/details/the-great-train-robbery-1903-tmdb5698"
+        }
+      ]
+    }
+  ]
+}
