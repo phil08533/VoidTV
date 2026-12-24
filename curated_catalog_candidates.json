@@ -2566,13 +2566,13 @@
       "title": "Cimarron",
       "year": 1931,
       "category": "western",
-      "rights_basis": "Library of Congress film-title lists; U.S. films published before 1931 are public domain under the expired 95-year term",
-      "rights_source": "https://ask.loc.gov/film-tv-video/faq/302791",
+      "rights_basis": "Duke University Public Domain Day 2026: Cimarron registered for U.S. copyright in 1930; Duke states that the earlier copyright year controls despite 1931 release",
+      "rights_source": "https://cspd.law.duke.edu/publicdomainday/2026",
       "source_title_list": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/films-not-yet-named-to-the-registry/",
       "jurisdiction": "US",
       "status": "pending_archive_source_match",
       "content_filter": "non-pornographic title selection; exclude pornographic works and adult-film categories",
-      "note": "Title/year is drawn from the Library of Congress silent-film title lists. Pre-1931 US publication term has expired. Do not import unless exact Archive metadata and a playable video file are found; review added music/restoration/subtitle rights in the specific scan."
+      "note": "Duke specifically identifies this 1931-release film as public domain because its copyright registration was in 1930. Import only an exact source copy; review added restoration, soundtrack, subtitles, etc."
     }
   ]
 }
